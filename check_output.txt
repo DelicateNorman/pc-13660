@@ -1,0 +1,8 @@
+Flux constants passed. Trace gap fraction exceeds 14169/100352
+Doubling the combined smallness allowance breaks this gap estimate.
+Interpolation powers, p=infinity and fourth-moment identity passed.
+Manufactured Hodge pair and orientation passed. Wrong flux sign and transverse shear drift rejected.
+Four widths, constant scaled squared distance and L2/Linf map costs: 0.084365 4.537303 12.565167
+Zero mean, scalar transport, phase separation and missing-constant test passed.
+42 reference potential gaps passed, including near-equal amplitudes and both speed signs.
+Twelve folded graph intersections passed. Adding a nonzero horizontal mean changes the action.

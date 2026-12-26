@@ -1,0 +1,22 @@
+{"timestamp": "2026-12-26T16:02:42.404Z", "action": "Compared the questions on Euler stability and invariant tori."}
+{"timestamp": "2026-12-26T16:02:58.184Z", "action": "Checked the official question, GitHub issue list and both Elgindi papers."}
+{"timestamp": "2026-12-26T16:03:06.581Z", "action": "Read the separate orbital problem proposal and identified a newer preprint."}
+{"timestamp": "2026-12-26T16:03:13.913Z", "action": "Retrieved Wang, Zhu and Zuo and compared their instability statement."}
+{"timestamp": "2026-12-26T16:04:27.433Z", "action": "Read the unresolved shear case and the direction of the constructed traveling waves."}
+{"timestamp": "2026-12-26T16:07:13.825Z", "action": "Checked the moving-frame convention and the role of graph coordinates in the preprint."}
+{"timestamp": "2026-12-26T16:07:45.038Z", "action": "Rechecked the mean velocity, vorticity sign and exact scope of Remark 1.5."}
+{"timestamp": "2026-12-26T16:07:54.393Z", "action": "Searched related issues and the live accepted solution index."}
+{"timestamp": "2026-12-26T16:09:27.726Z", "action": "Compared quantitative orbital estimates with the individual stability question."}
+{"timestamp": "2026-12-26T16:11:07.961Z", "action": "Wrote the material graph argument, endpoint gradient bound, flux estimate and moving-average consequence."}
+{"timestamp": "2026-12-26T16:11:31.595Z", "action": "Checked the printed formulas and author information against the sources."}
+{"timestamp": "2026-12-26T16:13:47.007Z", "action": "Reviewed the transport assumptions needed for bounded-vorticity flows."}
+{"timestamp": "2026-12-26T16:14:31.459Z", "action": "Added a horizontal particle separation result requiring no initial derivative bound."}
+{"timestamp": "2026-12-26T16:14:39.817Z", "action": "Checked the new flow argument, mollification and references in the compiled proof."}
+{"timestamp": "2026-12-26T16:15:58.849Z", "action": "Verified the December preprint version against the current PDF by hash."}
+{"timestamp": "2026-12-26T16:16:10.059Z", "action": "Checked both earlier arXiv version histories."}
+{"timestamp": "2026-12-26T16:16:33.158Z", "action": "Added a prescribed-velocity example reaching the transport exponents and preserving scalar energy."}
+{"timestamp": "2026-12-26T16:17:57.052Z", "action": "Verified algebraic identities, flux signs and constants, including negative tests."}
+{"timestamp": "2026-12-26T16:18:28.955Z", "action": "Tested folded graphs, narrow smooth phase transitions, both signs and near-equal amplitudes."}
+{"timestamp": "2026-12-26T16:18:40.121Z", "action": "Repeated literature searches for first Laplacian eigenstates, shear states and Lyapunov stability."}
+{"timestamp": "2026-12-26T16:18:49.148Z", "action": "Rechecked the construction of traveling waves and the approximation for equal amplitudes."}
+{"timestamp": "2026-12-26T16:19:49.375Z", "action": "Prepared the guide, work log and issue and recorded both checks."}
